@@ -1,5 +1,7 @@
 # qrbar
 
+![qrbar banner](https://raw.githubusercontent.com/aaltatan/qrbar/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/qrbar/>**
 
 Generate barcodes and QR codes, and render sticker and label documents
