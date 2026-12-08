@@ -1,9 +1,9 @@
 [project]
 name = "qrbar"
-version = "0.1.2"
+version = "0.1.3"
 description = "Generate barcodes and QR codes and render sticker and label documents (docx, ZPL) from templates."
 readme = "README.md"
-license = "GPL-3.0-or-later"
+license = "MIT"
 license-files = ["LICENSE", "src/qrbar/fonts/OFL.txt"]
 keywords = ["barcode", "qr", "zpl", "docx", "label", "sticker", "datamatrix", "arabic"]
 authors = [

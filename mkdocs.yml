@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/qrbar/
 repo_url: https://github.com/aaltatan/qrbar
 repo_name: aaltatan/qrbar
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-or-later
+copyright: MIT
 exclude_docs: make_images.py
 
 theme:

@@ -720,5 +720,5 @@ the QR error correction level.
 
 ## License
 
-GPL-3.0-or-later. The bundled IBM Plex Sans Arabic font is under the SIL Open
+MIT ([LICENSE](LICENSE)). The bundled IBM Plex Sans Arabic font is under the SIL Open
 Font License 1.1 ([`src/qrbar/fonts/OFL.txt`](src/qrbar/fonts/OFL.txt)).
