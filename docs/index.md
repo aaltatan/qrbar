@@ -1,3 +1,7 @@
+---
+title: Generate barcodes, QR codes and ZPL labels in Python
+---
+
 # qrbar
 
 **Barcodes, QR codes, and sticker and label documents from templates, for one item or thousands.**
